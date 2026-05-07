@@ -42,14 +42,14 @@ pip install ultralytics opencv-python numpy pandas matplotlib tqdm pycocotools t
 ### 1. Convert dataset to YOLO format
 
 ```bash
-python src/convert_to_yolo_seg.py
+python convert_to_yolo_seg.py
 ```
 This converts .tif images and masks into YOLO segmentation format.
 
 ### 2. Train the model
 
 ```bash
-python src/train_final_experiment.py
+python train_final_experiment.py
 ```
 
 Key training settings:
@@ -61,7 +61,7 @@ Key training settings:
 
 ### 3. Run inference
 ```bash
-python src/infer_yolo_to_coco.py
+python infer_yolo_to_coco.py
 ```
 This generates predictions in COCO JSON format: outputs/test-results.json
 
