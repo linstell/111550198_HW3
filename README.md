@@ -31,14 +31,10 @@ python -m venv .venv
 .venv\Scripts\activate   # Windows
 ```
 Install dependencies:
-ultralytics
-opencv-python
-numpy
-pandas
-matplotlib
-tqdm
-pycocotools
-tifffile
+
+```bash
+pip install ultralytics opencv-python numpy pandas matplotlib tqdm pycocotools tifffile
+```
 
 ---
 ## Usage
